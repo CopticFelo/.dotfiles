@@ -1,0 +1,102 @@
+{ inputs, pkgs, ... }:
+{
+  imports = [
+    inputs.nixos-apple-silicon.nixosModules.default
+    # Run `sudo nixos-generate-config --show-hardware-config | tee hardware-configuration.nix`
+    # and uncomment this line.
+    ./hardware-configuration.nix
+  ];
+
+  nix.settings = {
+    extra-substituters = [ "https://vicinae.cachix.org" ];
+    extra-trusted-public-keys = [ "vicinae.cachix.org-1:1kDrfienkGHPYbkpNj1mWTr7Fm1+zcenzgTizIcI3oc=" ];
+  };
+
+  boot = {
+    loader.systemd-boot.enable = true;
+    loader.efi.canTouchEfiVariables = false;
+  };
+
+  hardware = {
+    bluetooth.enable = true;
+    asahi = {
+      enable = true;
+      setupAsahiSound = true;
+    };
+  };
+
+  zramSwap = {
+    enable = true;
+    memoryPercent = 50;
+  };
+
+  nix.settings = {
+    experimental-features = [
+      "flakes"
+      "nix-command"
+    ];
+  };
+  networking = {
+    networkmanager.enable = true;
+    networkmanager.wifi.backend = "iwd";
+    wireless.iwd = {
+      enable = true;
+      settings.General.EnableNetworkConfiguration = true;
+    };
+  };
+
+  time.timeZone = "Africa/Cairo";
+
+  users.defaultUserShell = pkgs.zsh;
+
+  services.displayManager.ly.enable = true;
+  services.timesyncd.enable = true;
+  services.gvfs.enable = true;
+  services.udisks2.enable = true;
+  services.upower.enable = true;
+  services.gnome.sushi.enable = true;
+  services.cloudflare-warp.enable = true;
+
+  nixpkgs.config.allowUnfree = true;
+  environment.systemPackages = with pkgs; [
+    asahi-bless
+    git
+    ghostty
+    librewolf
+    restic
+    nautilus
+    brightnessctl
+    fzf
+    cloudflare-warp
+  ];
+
+  fonts.packages = with pkgs; [
+    nerd-fonts.arimo
+    nerd-fonts.fira-mono
+    nerd-fonts.aurulent-sans-mono
+    noto-fonts
+    noto-fonts-cjk-sans
+  ];
+
+  programs.zsh.enable = true;
+
+  programs.fuse.enable = true;
+
+  programs.neovim = {
+    enable = true;
+    defaultEditor = true;
+  };
+
+  programs.noctalia.systemd.enable = true;
+  programs.niri.enable = true;
+
+  users.mutableUsers = true;
+
+  # REMEMBER TO USE "passwd" AFTER ENABLING THIS TO NOT GET LOCKED OUT
+  users.users.felo = {
+    isNormalUser = true;
+    extraGroups = [ "wheel" ];
+  };
+
+  system.stateVersion = "26.11";
+}
