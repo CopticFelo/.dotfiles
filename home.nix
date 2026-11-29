@@ -25,6 +25,7 @@
     supertuxkart
     flat-remix-icon-theme
     lazygit
+    transmission_4-gtk
   ];
 
   gtk = {
