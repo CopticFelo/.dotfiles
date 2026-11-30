@@ -146,6 +146,7 @@
       };
 
       shell = {
+        corner_radius_scale = 0.4;
         polkit_agent = true;
       };
 
