@@ -26,6 +26,7 @@
     flat-remix-icon-theme
     lazygit
     transmission_4-gtk
+    vesktop
   ];
 
   gtk = {
