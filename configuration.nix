@@ -61,6 +61,13 @@
   environment.systemPackages = with pkgs; [
     asahi-bless
     git
+    file
+    man-pages
+    man-pages-posix
+    tree
+    unzip
+    zip
+    p7zip
     ghostty
     librewolf
     restic
@@ -76,6 +83,16 @@
     nerd-fonts.aurulent-sans-mono
     noto-fonts
     noto-fonts-cjk-sans
+  ];
+
+  documentation.dev.enable = true;
+
+  programs.nix-ld.enable = true;
+  programs.nix-ld.libraries = with pkgs; [
+    sdl2-compat
+    faudio
+    openal
+    icu
   ];
 
   programs.zsh.enable = true;
