@@ -27,6 +27,9 @@
     lazygit
     transmission_4-gtk
     vesktop
+    ani-cli
+    ani-skip
+    mpv
   ];
 
   gtk = {
