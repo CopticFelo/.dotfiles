@@ -30,6 +30,7 @@
     ani-cli
     ani-skip
     mpv
+    fastfetch
   ];
 
   gtk = {
@@ -47,6 +48,7 @@
   };
 
   programs.zsh = {
+    initContent = pkgs.lib.mkOrder 1500 "fastfetch --config examples/16";
     enable = true;
     enableCompletion = true;
     autosuggestion.enable = true;
