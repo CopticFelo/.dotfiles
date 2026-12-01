@@ -34,6 +34,7 @@
     clang
     clang-tools
     drawy
+    nirius
   ];
 
   gtk = {

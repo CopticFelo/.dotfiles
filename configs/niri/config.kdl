@@ -285,10 +285,11 @@ layout {
 
 // This line starts waybar, a commonly used bar for Wayland compositors.
 // spawn-at-startup "waybar"
+spawn-at-startup "niriusd"
 
 // To run a shell command (with variables, pipes, etc.), use spawn-sh-at-startup:
 spawn-sh-at-startup "noctalia"
-spawn-sh-at-startup "vesktop -m"
+spawn-sh-at-startup "vesktop"
 // spawn-sh-at-startup "easyeffects -w"
 // spawn-sh-at-startup "niri-screen-time --daemon"
 // spawn-sh-at-startup "sleep 2 && pw-play /home/felo/.local/share/sounds/Windows7/stereo/desktop-login.ogg"
@@ -675,6 +676,9 @@ binds {
     // Powers off the monitors. To turn them back on, do any input like
     // moving the mouse or pressing any other key.
     Mod+Shift+P { power-off-monitors; }
+
+    // Scratchpad (nirius)
+    Ctrl+Alt+D { spawn-sh "nirius scratchpad-show --app-id vesktop"; }
 }
 
 include "./noctalia.kdl"
