@@ -33,6 +33,7 @@
     fastfetch
     clang
     clang-tools
+    drawy
   ];
 
   gtk = {
