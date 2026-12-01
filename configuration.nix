@@ -76,6 +76,7 @@
     brightnessctl
     fzf
     cloudflare-warp
+    python3
   ];
 
   fonts.packages = with pkgs; [
