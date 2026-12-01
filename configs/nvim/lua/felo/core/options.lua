@@ -41,7 +41,7 @@ vim.opt.ignorecase = true
 vim.opt.smartcase = true
 
 -- LSP
-vim.lsp.enable("sourcekit")
+vim.lsp.enable("clangd")
 vim.lsp.enable("nixd")
 vim.lsp.enable("mesonlsp")
 vim.lsp.enable("basedpyright")

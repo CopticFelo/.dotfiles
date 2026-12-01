@@ -61,6 +61,7 @@
   environment.systemPackages = with pkgs; [
     asahi-bless
     git
+    gcc
     file
     man-pages
     man-pages-posix

@@ -31,6 +31,8 @@
     ani-skip
     mpv
     fastfetch
+    clang
+    clang-tools
   ];
 
   gtk = {
