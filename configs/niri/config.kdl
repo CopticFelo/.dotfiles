@@ -112,7 +112,7 @@ layout {
 
   background-color "transparent"
 
-  default-column-width { proportion 0.6; }
+  default-column-width { proportion 0.8; }
 }
 // Settings that influence how windows are positioned and sized.
 // Find more information on the wiki:
