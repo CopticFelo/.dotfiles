@@ -679,6 +679,7 @@ binds {
 
     // Scratchpad (nirius)
     Ctrl+Alt+D { spawn-sh "nirius scratchpad-show --app-id vesktop"; }
+    Ctrl+Alt+Comma { spawn-sh "nirius scratchpad-toggle"; }
 }
 
 include "./noctalia.kdl"
