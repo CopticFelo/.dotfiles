@@ -125,9 +125,29 @@
     systemd = {
       enable = true; # default: false
       autoStart = true; # default: true (if systemd.enable is true)
-      # environment = {
-      #   USE_LAYER_SHELL = 1;
-      # };
+    };
+    settings = {
+      font = {
+        normal = {
+          family = "AurulentSansM Nerd Font";
+        };
+      };
+      theme = {
+        light = {
+          name = "noctalia";
+        };
+        dark = {
+          name = "ayu-dark";
+        };
+      };
+      launcher_window = {
+        compact_mode = {
+          enabled = true;
+        };
+        layer_shell = {
+          layer = "overlay";
+        };
+      };
     };
   };
 
