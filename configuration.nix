@@ -37,6 +37,7 @@
     ];
   };
   networking = {
+    hostName = "CORE";
     networkmanager.enable = true;
     networkmanager.wifi.backend = "iwd";
     wireless.iwd = {

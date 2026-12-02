@@ -1,5 +1,5 @@
 {
-  description = "NixOS starter flake with Apple Silicon support";
+  description = "CORE's flake";
 
   inputs = {
     nixpkgs.url = "github:nixos/nixpkgs?ref=nixos-unstable";
@@ -30,7 +30,7 @@
       pkgs = import nixpkgs { inherit system; };
     in
     {
-      nixosConfigurations.nixos = nixpkgs.lib.nixosSystem {
+      nixosConfigurations.CORE = nixpkgs.lib.nixosSystem {
         inherit system;
         specialArgs = { inherit inputs; };
         modules = [
