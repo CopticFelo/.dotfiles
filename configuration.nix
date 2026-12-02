@@ -49,7 +49,12 @@
 
   users.defaultUserShell = pkgs.zsh;
 
-  services.displayManager.ly.enable = true;
+  services.displayManager.ly = {
+    enable = true;
+    settings = {
+      animation = "colormix";
+    };
+  };
   services.timesyncd.enable = true;
   services.gvfs.enable = true;
   services.udisks2.enable = true;
