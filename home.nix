@@ -35,7 +35,29 @@
     clang-tools
     drawy
     nirius
+    quick-lookup
   ];
+
+  services.easyeffects = {
+    enable = true;
+    preset = {
+      output = "macaudio-preset";
+    };
+    extraPresets = {
+      macaudio-preset = {
+        output = {
+          blocklist = [ ];
+          "plugins_order" = [
+            "filter#0"
+          ];
+          soe."filter#0" = {
+            bypass = false;
+            type = 5;
+          };
+        };
+      };
+    };
+  };
 
   gtk = {
     enable = true;
@@ -114,6 +136,10 @@
         };
         "addon@darkreader.org" = {
           install_url = "https://addons.mozilla.org/firefox/downloads/latest/darkreader/latest.xpi";
+          installation_mode = "force_installed";
+        };
+        "{9b84b6b4-07c4-4b4b-ba21-394d86f6e9ee}" = {
+          install_url = "https://addons.mozilla.org/firefox/downloads/latest/black21/latest.xpi";
           installation_mode = "force_installed";
         };
       };
