@@ -426,7 +426,7 @@ binds {
     Ctrl+Return hotkey-overlay-title="Open a Terminal: Ghostty" { spawn "ghostty"; }
     Ctrl+E hotkey-overlay-title="Open Dolphin" { spawn-sh "nautilus"; }
     Ctrl+Space hotkey-overlay-title="Run an Application: Vicinae" { spawn-sh "vicinae toggle"; }
-    Ctrl+Alt+L hotkey-overlay-title="Lock the Screen: DMS" { spawn-sh "dms ipc call lock lock"; }
+    Ctrl+Alt+L hotkey-overlay-title="Lock the Screen: Noctalia" { spawn-sh "noctalia msg session lock"; }
 
     // Use spawn-sh to run a shell command. Do this if you need pipes, multiple commands, etc.
     // Note: the entire command goes as a single argument. It's passed verbatim to `sh -c`.
