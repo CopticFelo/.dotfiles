@@ -36,6 +36,7 @@
     drawy
     nirius
     quick-lookup
+    kdePackages.okular
   ];
 
   services.kdeconnect = {
