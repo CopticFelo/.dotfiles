@@ -38,6 +38,15 @@
   };
   networking = {
     hostName = "CORE";
+    firewall = rec {
+      allowedTCPPortRanges = [
+        {
+          from = 1714;
+          to = 1764;
+        }
+      ];
+      allowedUDPPortRanges = allowedTCPPortRanges;
+    };
     networkmanager.enable = true;
     networkmanager.wifi.backend = "iwd";
     wireless.iwd = {

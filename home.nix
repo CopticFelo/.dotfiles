@@ -38,6 +38,10 @@
     quick-lookup
   ];
 
+  services.kdeconnect = {
+    enable = true;
+  };
+
   services.easyeffects = {
     enable = true;
     preset = {
