@@ -424,7 +424,7 @@ binds {
 
     // Suggested binds for running programs: terminal, app launcher, screen locker.
     Ctrl+Return hotkey-overlay-title="Open a Terminal: Ghostty" { spawn "ghostty"; }
-    Ctrl+E hotkey-overlay-title="Open Dolphin" { spawn-sh "nautilus"; }
+    Ctrl+E hotkey-overlay-title="Open Nautilus" { spawn-sh "nautilus"; }
     Ctrl+Space hotkey-overlay-title="Run an Application: Vicinae" { spawn-sh "vicinae toggle"; }
     Ctrl+Alt+L hotkey-overlay-title="Lock the Screen: Noctalia" { spawn-sh "noctalia msg session lock"; }
 
