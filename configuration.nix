@@ -84,6 +84,7 @@
     cloudflare-warp
     python3
     xwayland-satellite
+    glib
   ];
 
   fonts.packages = with pkgs; [
