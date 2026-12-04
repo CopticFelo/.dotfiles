@@ -87,7 +87,6 @@
     ghostty
     librewolf
     restic
-    nautilus
     brightnessctl
     fzf
     cloudflare-warp

@@ -7,6 +7,7 @@
 {
   imports = [
     inputs.noctalia.homeModules.default
+    inputs.luciole.homeModules.default
   ];
   home.stateVersion = "26.11";
   home.username = "felo";
@@ -243,6 +244,15 @@
     };
   };
 
+  programs.luciole = {
+    enable = true;
+    settings = {
+      browser = {
+        show_hidden = true;
+      };
+    };
+  };
+
   programs.git = {
     enable = true;
     settings = {
@@ -265,6 +275,21 @@
       theme = "Adventure";
       window-decoration = "none";
       macos-titlebar-style = "tabs";
+    };
+  };
+
+  xdg.portal = {
+    enable = true;
+    extraPortals = [
+      inputs.luciole.packages.${pkgs.stdenv.hostPlatform.system}.default
+      pkgs.xdg-desktop-portal-gtk
+    ];
+    config.common = {
+      default = [ "gtk" ];
+      "org.freedesktop.impl.portal.FileChooser" = [
+        "luciole"
+        "gtk"
+      ];
     };
   };
 
