@@ -12,6 +12,8 @@
         "toolkit.legacyUserProfileCustomizations.stylesheets" = true;
         "browser.ctrlTab.sortByRecentlyUsed" = true;
         "sidebar.revamp" = false;
+        "browser.gesture.swipe.left" = "";
+        "browser.gesture.swipe.right" = "";
       };
       userChrome = ''
         #TabsToolbar {
