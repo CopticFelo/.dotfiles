@@ -4,6 +4,9 @@
   inputs,
   ...
 }:
+let
+  armsx2 = pkgs.callPackage ./pkgs/armsx2 { };
+in
 {
   imports = [
     ./home-modules/librewolf.nix
@@ -46,6 +49,7 @@
     nirius
     quick-lookup
     kdePackages.okular
+    armsx2
   ];
 
   services.kdeconnect = {
