@@ -25,11 +25,12 @@ in
   home.homeDirectory = "/home/felo";
 
   home.packages = with pkgs; [
-    # rustc
-    # cargo
-    # rustfmt
-    # clippy
-    # rust-analyzer
+    rustc
+    cargo
+    rustfmt
+    clippy
+    rust-analyzer
+    pkgconf
     localsend
     nixd
     nixfmt
