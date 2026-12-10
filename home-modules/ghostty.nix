@@ -4,7 +4,8 @@
     settings = {
       font-family = "AurulentSansM Nerd Font";
       font-size = 15;
-      background-opacity = 0.9;
+      background-opacity = 0.4;
+      background-blur = true;
       theme = "Adventure";
       window-decoration = "none";
       macos-titlebar-style = "tabs";
