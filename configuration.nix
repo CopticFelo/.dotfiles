@@ -46,6 +46,10 @@
         }
       ];
       allowedUDPPortRanges = allowedTCPPortRanges;
+      allowedUDPPorts = [
+        2757
+        2759
+      ];
     };
     networkmanager.enable = true;
     networkmanager.wifi.backend = "iwd";
