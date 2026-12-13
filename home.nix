@@ -53,6 +53,7 @@ in
     armsx2
     dolphin-emu
     losange
+    basedpyright
   ];
 
   services.kdeconnect = {
