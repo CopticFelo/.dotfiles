@@ -51,6 +51,7 @@ in
     quick-lookup
     kdePackages.okular
     armsx2
+    dolphin-emu
   ];
 
   services.kdeconnect = {
