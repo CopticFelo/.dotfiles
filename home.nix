@@ -52,6 +52,7 @@ in
     kdePackages.okular
     armsx2
     dolphin-emu
+    losange
   ];
 
   services.kdeconnect = {
