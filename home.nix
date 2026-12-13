@@ -63,8 +63,8 @@ in
   gtk = {
     enable = true;
     iconTheme = {
-      name = "Flat-Remix-Orange-Dark";
-      package = pkgs.flat-remix-icon-theme;
+      name = "breeze";
+      package = pkgs.kdePackages.breeze-icons;
     };
   };
 
