@@ -151,7 +151,8 @@
         font_scale = 1.1;
         position = "bottom";
         margin_ends = 0;
-        background_opacity = 0.45;
+        radius = 0;
+        background_opacity = 0.85;
         capsule_group = [ ];
         start = [
           "session"
