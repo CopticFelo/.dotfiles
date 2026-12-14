@@ -55,6 +55,26 @@
         "type": "github"
       }
     },
+    "nix-x86-on-aarch64": {
+      "inputs": {
+        "nixpkgs": [
+          "nixpkgs"
+        ]
+      },
+      "locked": {
+        "lastModified": 1796570787,
+        "narHash": "sha256-7/luanziNRbo4LjTYa2d2MNXeM2IcE/rTWYNX/j47Zg=",
+        "owner": "CopticFelo",
+        "repo": "nix-x86-on-aarch64",
+        "rev": "6617313cf8a3a651fdd907552d859955fdd24f40",
+        "type": "github"
+      },
+      "original": {
+        "owner": "CopticFelo",
+        "repo": "nix-x86-on-aarch64",
+        "type": "github"
+      }
+    },
     "nixos-apple-silicon": {
       "inputs": {
         "flake-compat": "flake-compat",
@@ -170,6 +190,7 @@
       "inputs": {
         "home-manager": "home-manager",
         "luciole": "luciole",
+        "nix-x86-on-aarch64": "nix-x86-on-aarch64",
         "nixos-apple-silicon": "nixos-apple-silicon",
         "nixpkgs": "nixpkgs",
         "noctalia": "noctalia",

@@ -20,6 +20,10 @@
       inputs.nixpkgs.follows = "nixpkgs";
     };
     vicinae.url = "github:vicinaehq/vicinae";
+    nix-x86-on-aarch64 = {
+      url = "github:CopticFelo/nix-x86-on-aarch64";
+      inputs.nixpkgs.follows = "nixpkgs";
+    };
   };
 
   outputs =
@@ -48,6 +52,14 @@
               extraSpecialArgs = { inherit inputs; };
               backupFileExtension = "bak";
               users.felo = ./home.nix;
+            };
+          }
+          inputs.nix-x86-on-aarch64.nixosModules.default
+          {
+            programs.x86-on-arm = {
+              enable = true;
+              steam.enable = true;
+              wine.enable = true;
             };
           }
         ];
