@@ -63,10 +63,14 @@
 
   users.defaultUserShell = pkgs.zsh;
 
+  environment.etc."ly/animation.dur".source = ./configs/wallpapers/blackhole-smooth-240x67.dur.dur;
+
   services.displayManager.ly = {
     enable = true;
     settings = {
-      animation = "colormix";
+      animation = "dur_file";
+      dur_file_path = "/etc/ly/animation.dur";
+      full_color = true;
     };
   };
   services.timesyncd.enable = true;
@@ -97,6 +101,7 @@
     python3
     xwayland-satellite
     glib
+    durdraw
   ];
 
   fonts.packages = with pkgs; [
