@@ -17,6 +17,7 @@
           community_ids = [
             "discord"
             "vicinae"
+            "lazygit"
           ];
         };
         wallpaper_scheme = "m3-monochrome";
