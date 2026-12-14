@@ -90,6 +90,22 @@ in
     };
   };
 
+  xdg.dataFile."luciole/scripts/Send via KDE Connect" =
+    let
+      script = pkgs.writeShellScript "share-via-kdeconnect" ''
+        DEVICE=$(kdeconnect-cli --list-available --name-only | noctalia dmenu -p "Send to device...")
+        [ -z "$DEVICE" ] && exit 0  # Exit if cancelled
+
+        for file in "$@"; do
+          kdeconnect-cli --name "$DEVICE" --share "$file"
+        done
+      '';
+    in
+    {
+      source = script;
+      executable = true;
+    };
+
   xdg.configFile."wallpapers" = {
     source = config.lib.file.mkOutOfStoreSymlink "/home/felo/.nix/configs/wallpapers";
     recursive = true;
