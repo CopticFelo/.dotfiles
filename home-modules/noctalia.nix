@@ -13,6 +13,7 @@
             "kcolorscheme"
             "luciole"
             "niri"
+            "btop"
           ];
           community_ids = [
             "discord"
