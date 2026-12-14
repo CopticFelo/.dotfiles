@@ -17,6 +17,7 @@ in
     ./home-modules/git.nix
     ./home-modules/ghostty.nix
     ./home-modules/luciole.nix
+    ./home-modules/anki.nix
     inputs.noctalia.homeModules.default
     inputs.luciole.homeModules.default
   ];
