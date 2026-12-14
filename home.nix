@@ -55,6 +55,7 @@ in
     dolphin-emu
     losange
     basedpyright
+    loupe
   ];
 
   services.kdeconnect = {
