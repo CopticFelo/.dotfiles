@@ -370,6 +370,13 @@ window-rule {
     open-floating true
 }
 
+window-rule {
+    match app-id="vesktop"
+    open-floating true
+    default-column-width { proportion 0.7; }
+    default-window-height { proportion 0.8; }
+}
+
 // window-rule {
 //     match app-id="zen"
 //     open-maximized-to-edges true
