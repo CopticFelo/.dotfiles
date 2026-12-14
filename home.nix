@@ -90,6 +90,11 @@ in
     };
   };
 
+  xdg.configFile."wallpapers" = {
+    source = config.lib.file.mkOutOfStoreSymlink "/home/felo/.nix/configs/wallpapers";
+    recursive = true;
+  };
+
   xdg.configFile."nvim" = {
     source = config.lib.file.mkOutOfStoreSymlink "/home/felo/.nix/configs/nvim";
     recursive = true;
