@@ -102,6 +102,7 @@
     xwayland-satellite
     glib
     durdraw
+    gnumake
   ];
 
   fonts.packages = with pkgs; [
