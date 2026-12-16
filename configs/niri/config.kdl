@@ -15,6 +15,7 @@ input {
 
             // For example:
             layout "us,ara(mac)"
+            variant "mac,"
             options "grp:win_space_toggle,caps:swapescape,ctrl:swap_lwin_lctl"
             // If this section is empty, niri will fetch xkb settings
             // from org.freedesktop.locale1. You can control these using
