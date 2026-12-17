@@ -56,6 +56,7 @@ in
     losange
     basedpyright
     loupe
+    fractal
   ];
 
   services.kdeconnect = {
