@@ -136,7 +136,22 @@
   };
 
   programs.noctalia.systemd.enable = true;
-  programs.niri.enable = true;
+  programs.niri = {
+    enable = true;
+    package = (
+      pkgs.niri.overrideAttrs (
+        finalAttrs: previousAttrs: {
+          src = pkgs.fetchFromGitHub {
+            owner = "niri-wm";
+            repo = "niri";
+            rev = "1c42182a3e4bc9718dfbd7075c3a18247b14f07c";
+            hash = "sha256-l4Nxd2iXhbpQkBG86RzsVwpefp41x8b6rQxfnDNKoec=";
+          };
+          cargoHash = "sha256-Uh/PTKrhXKZRzHbTQ3mDL+Uh3T2Gg0P8iMlzvzIfpx8=";
+        }
+      )
+    );
+  };
 
   users.mutableUsers = true;
 
